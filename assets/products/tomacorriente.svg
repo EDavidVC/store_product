@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title description">
+  <title id="title">Tomacorriente doble con toma a tierra</title>
+  <desc id="description">Ilustración de una placa blanca con dos enchufes de tres entradas.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f4f7fa"/>
+      <stop offset="1" stop-color="#dce6ef"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#e7edf3"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#53677d" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#background)"/>
+  <ellipse cx="400" cy="438" rx="178" ry="23" fill="#b9c6d3" opacity=".5"/>
+  <rect x="260" y="46" width="280" height="398" rx="30" fill="url(#plate)" stroke="#c3ced9" stroke-width="7" filter="url(#shadow)"/>
+  <circle cx="400" cy="76" r="7" fill="#9aa8b6"/>
+  <circle cx="400" cy="414" r="7" fill="#9aa8b6"/>
+  <g fill="#49596b">
+    <rect x="352" y="124" width="18" height="58" rx="9"/>
+    <rect x="430" y="124" width="18" height="58" rx="9"/>
+    <path d="M400 190c-12 15-17 23-17 32a17 17 0 0 0 34 0c0-9-5-17-17-32z"/>
+    <rect x="352" y="275" width="18" height="58" rx="9"/>
+    <rect x="430" y="275" width="18" height="58" rx="9"/>
+    <path d="M400 341c-12 15-17 23-17 32a17 17 0 0 0 34 0c0-9-5-17-17-32z"/>
+  </g>
+  <path d="M294 105h18M488 105h18M294 385h18M488 385h18" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+</svg>
