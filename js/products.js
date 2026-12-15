@@ -87,7 +87,7 @@ window.JC_PRODUCTS = [
     price: 14.50,
     unit: 'unidad',
     icon: 'plug',
-    image: 'assets/products/tomacorriente.jpg'
+    image: 'assets/products/tomacorriente.svg'
   },
 
   /* ---------- Plomería ---------- */
@@ -110,7 +110,7 @@ window.JC_PRODUCTS = [
     unit: 'unidad',
     icon: 'pipe',
     badge: 'Nuevo',
-    image: 'assets/products/grifo.jpg'
+    image: 'assets/products/grifo.svg'
   },
   {
     id: 'cinta-teflon',
